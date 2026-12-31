@@ -1,6 +1,6 @@
 [
   {
-    "promo_id": "AUTO-CRAWL-PRUDENTIAL-1798599214921-429",
+    "promo_id": "AUTO-CRAWL-PRUDENTIAL-1798685625537-787",
     "insurer": "Prudential",
     "product_name": "保誠 雋富多元貨幣計劃",
     "product_aliases": [
@@ -15,7 +15,7 @@
       5
     ],
     "validity": {
-      "start_date": "2026-12-30",
+      "start_date": "2026-12-31",
       "end_date": "2026-11-30",
       "channel": "All"
     },
@@ -35,11 +35,11 @@
       "source_type": "Official_Circular",
       "confidence_level": "Verified",
       "verified_by_editor": false,
-      "created_at": "2026-12-30T02:53:34.921Z"
+      "created_at": "2026-12-31T02:53:45.537Z"
     }
   },
   {
-    "promo_id": "AUTO-CRAWL-AIA-1798599214921-101",
+    "promo_id": "AUTO-CRAWL-AIA-1798685625537-445",
     "insurer": "AIA",
     "product_name": "友邦 盈御多元貨幣計劃 3",
     "product_aliases": [
@@ -54,7 +54,7 @@
       5
     ],
     "validity": {
-      "start_date": "2026-12-30",
+      "start_date": "2026-12-31",
       "end_date": "2026-11-30",
       "channel": "All"
     },
@@ -74,11 +74,11 @@
       "source_type": "Official_Circular",
       "confidence_level": "Verified",
       "verified_by_editor": false,
-      "created_at": "2026-12-30T02:53:34.921Z"
+      "created_at": "2026-12-31T02:53:45.537Z"
     }
   },
   {
-    "promo_id": "AUTO-CRAWL-MANULIFE-1798599214921-622",
+    "promo_id": "AUTO-CRAWL-MANULIFE-1798685625537-282",
     "insurer": "Manulife",
     "product_name": "宏利 宏摯多元儲蓄計劃",
     "product_aliases": [
@@ -93,7 +93,7 @@
       5
     ],
     "validity": {
-      "start_date": "2026-12-30",
+      "start_date": "2026-12-31",
       "end_date": "2026-11-30",
       "channel": "All"
     },
@@ -113,11 +113,11 @@
       "source_type": "Official_Circular",
       "confidence_level": "Verified",
       "verified_by_editor": false,
-      "created_at": "2026-12-30T02:53:34.921Z"
+      "created_at": "2026-12-31T02:53:45.537Z"
     }
   },
   {
-    "promo_id": "AUTO-CRAWL-FWD-1798599214921-777",
+    "promo_id": "AUTO-CRAWL-FWD-1798685625537-259",
     "insurer": "FWD",
     "product_name": "富衛 危疾加諾保",
     "product_aliases": [
@@ -132,7 +132,7 @@
       5
     ],
     "validity": {
-      "start_date": "2026-12-30",
+      "start_date": "2026-12-31",
       "end_date": "2026-11-30",
       "channel": "All"
     },
@@ -146,7 +146,7 @@
       "source_type": "Official_Circular",
       "confidence_level": "Verified",
       "verified_by_editor": false,
-      "created_at": "2026-12-30T02:53:34.921Z"
+      "created_at": "2026-12-31T02:53:45.537Z"
     }
   }
 ]
